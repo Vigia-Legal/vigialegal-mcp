@@ -27,7 +27,7 @@ Si el SAT no responde, o el XML o los datos no se pueden leer, el CFDI no se con
 **Claude Code**, como plugin (trae el MCP y la skill `revisar-proveedores`; al instalarlo, Claude Code le pide la llave):
 
 ```bash
-claude plugin marketplace add Francis-builds/vigialegal-mcp
+claude plugin marketplace add Vigia-Legal/vigialegal-mcp
 claude plugin install vigialegal@vigialegal
 ```
 
